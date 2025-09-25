@@ -1,0 +1,43 @@
+<mvc:View controllerName="transfer.approval.zgbcfleet.controller.TransferApproval" xmlns:mvc="sap.ui.core.mvc"
+	xmlns:html="http://www.w3.org/1999/xhtml" displayBlock="true" xmlns="sap.m" xmlns:l="sap.ui.layout" xmlns:f="sap.ui.layout.form" xmlns:core="sap.ui.core">
+	<App id="idAppControl">
+		<pages>
+			<Page title="{i18n>title}">
+				<content>
+					<VBox class="sapUiSmallMargin">
+						<f:SimpleForm id="idReturn" editable="true" layout="ResponsiveGridLayout" title="Transfer Request Details" labelSpanXL="4" labelSpanL="3"
+							labelSpanM="4" labelSpanS="12" adjustLabelSpan="false" emptySpanXL="0" emptySpanL="4" emptySpanM="0" emptySpanS="0" columnsXL="2"
+							columnsL="1" columnsM="1" singleContainerFullSize="false">
+							<f:content>
+								<Label text="Transfer Reqeuest ID" />
+								<Text id="idTransfer" text="" />
+								<Label text="Requested By" />
+								<Text id="idRequestor" text="" />
+								<Label text="Date Requested" />
+								<Text id="idDate" text="" />
+								<Label text="Transferor Employee ID" />
+								<Text id="idempId" text="" />
+								<Label text="Transferor Employee Name"/>
+								<Text id="idEmpName" text=""/>
+								<Label text="Transferee Employee ID" />
+								<Text id="idempId1" text="" />
+								<Label text="Transferee Employee Name"/>
+								<Text id="idEmpName1" text=""/>
+								<Label text="Vehicle assigned to employee"/>
+								<Text id="idEmpVehicle" text=""/>
+								<Label text="Vehicle Description"/>
+								<Text id="idVehDescr" text=""/>
+								<Label text="Vehicle Plate Number"/>
+								<Text id="idVehPlate" text=""/>
+								<Label text="Penality Amount" required="true"/>
+								<Input id="idPenality" type="Number" width="180px" required="true"  />
+								<Label text="" />
+								<Button text="Submit Penality Amount" press="onSubmit" width="200px" />
+							</f:content>
+						</f:SimpleForm>
+					</VBox>	
+				</content>
+			</Page>
+		</pages>
+	</App>
+</mvc:View>

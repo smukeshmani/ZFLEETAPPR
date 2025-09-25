@@ -1,0 +1,48 @@
+<edmx:Edmx xmlns:edmx="http://schemas.microsoft.com/ado/2007/06/edmx"
+	xmlns:m="http://schemas.microsoft.com/ado/2007/08/dataservices/metadata" xmlns:sap="http://www.sap.com/Protocols/SAPData" Version="1.0">
+	<edmx:DataServices m:DataServiceVersion="2.0">
+		<Schema xmlns="http://schemas.microsoft.com/ado/2008/09/edm" Namespace="ZGBC_FLEET_RETURN_SRV" xml:lang="en" sap:schema-version="1">
+			<EntityType Name="empDetails" sap:content-version="1">
+				<Key><PropertyRef Name="empId"/></Key><Property Name="empId" Type="Edm.String" Nullable="false" MaxLength="6" sap:unicode="false" sap:creatable="false" sap:updatable="false"
+					sap:sortable="false" sap:filterable="false"/><Property Name="empName" Type="Edm.String" Nullable="false" MaxLength="45" sap:unicode="false" sap:creatable="false" sap:updatable="false"
+					sap:sortable="false" sap:filterable="false"/><Property Name="Equnr" Type="Edm.String" Nullable="false" MaxLength="18" sap:unicode="false" sap:creatable="false" sap:updatable="false"
+					sap:sortable="false" sap:filterable="false"/><Property Name="EquDescr" Type="Edm.String" Nullable="false" MaxLength="40" sap:unicode="false" sap:creatable="false" sap:updatable="false"
+					sap:sortable="false" sap:filterable="false"/><Property Name="Plate" Type="Edm.String" Nullable="false" MaxLength="18" sap:unicode="false" sap:creatable="false" sap:updatable="false"
+					sap:sortable="false" sap:filterable="false"/></EntityType>
+			<EntityType Name="transferCreate" sap:content-version="1">
+				<Key><PropertyRef Name="Ztransferor"/></Key><Property Name="Ztransferor" Type="Edm.String" Nullable="false" MaxLength="8" sap:unicode="false" sap:label="Transferor"
+					sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/><Property Name="Zequnr" Type="Edm.String" Nullable="false" MaxLength="18" sap:unicode="false" sap:label="Equipment" sap:creatable="false"
+					sap:updatable="false" sap:sortable="false" sap:filterable="false"/><Property Name="Ztransferee" Type="Edm.String" Nullable="false" MaxLength="8" sap:unicode="false" sap:label="Transferee"
+					sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/><Property Name="Ztype" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Transfer type" sap:creatable="false"
+					sap:updatable="false" sap:sortable="false" sap:filterable="false"/><Property Name="Zvehicletype" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Vehicle Type"
+					sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/><Property Name="Zduplicate" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Duplicate" sap:creatable="false"
+					sap:updatable="false" sap:sortable="false" sap:filterable="false"/><Property Name="Zrecord" Type="Edm.String" Nullable="false" MaxLength="9" sap:unicode="false" sap:label="Zrecord" sap:creatable="false"
+					sap:updatable="false" sap:sortable="false" sap:filterable="false"/><Property Name="Zissuetype" Type="Edm.String" Nullable="false" MaxLength="2" sap:unicode="false" sap:label="zissuetype"
+					sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/><Property Name="ZPlate" Type="Edm.String" Nullable="false" MaxLength="18" sap:unicode="false" sap:label="plate" sap:creatable="false"
+					sap:updatable="false" sap:sortable="false" sap:filterable="false"/></EntityType>
+			<EntityType Name="transferRequestDownload" sap:content-version="1">
+				<Key><PropertyRef Name="Zrecord"/></Key><Property Name="DriverID" Type="Edm.String" Nullable="false" MaxLength="8" sap:unicode="false" sap:label="KUNNR" sap:creatable="false"
+					sap:updatable="false" sap:sortable="false" sap:filterable="false"/><Property Name="Zrecord" Type="Edm.String" Nullable="false" MaxLength="9" sap:unicode="false" sap:label="HR clearance Record"
+					sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/><Property Name="ZrequestDate" Type="Edm.String" Nullable="false" MaxLength="10" sap:unicode="false" sap:label="Request Date"
+					sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/><Property Name="ZrequestTime" Type="Edm.String" Nullable="false" MaxLength="10" sap:unicode="false" sap:label="Requested Time"
+					sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/><Property Name="Zrequestor" Type="Edm.String" Nullable="false" MaxLength="30" sap:unicode="false" sap:label="Requestor"
+					sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/><Property Name="Ztransferor" Type="Edm.String" Nullable="false" MaxLength="8" sap:unicode="false" sap:label="Transferor"
+					sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/><Property Name="Zequnr" Type="Edm.String" Nullable="false" MaxLength="18" sap:unicode="false" sap:label="Equipment" sap:creatable="false"
+					sap:updatable="false" sap:sortable="false" sap:filterable="false"/><Property Name="Ztransferee" Type="Edm.String" Nullable="false" MaxLength="8" sap:unicode="false" sap:label="Transferee"
+					sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/><Property Name="Ztype" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Transfer type" sap:creatable="false"
+					sap:updatable="false" sap:sortable="false" sap:filterable="false"/><Property Name="Zvehicletype" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Vehicle Type"
+					sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/><Property Name="Zissuetype" Type="Edm.String" Nullable="false" MaxLength="2" sap:unicode="false" sap:label="Type of issue with t"
+					sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/><Property Name="ZtypeStr" Type="Edm.String" Nullable="false" MaxLength="255" sap:unicode="false" sap:label="Char255" sap:creatable="false"
+					sap:updatable="false" sap:sortable="false" sap:filterable="false"/><Property Name="ZissuetypeStr" Type="Edm.String" Nullable="false" MaxLength="255" sap:unicode="false" sap:label="Char255"
+					sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/><Property Name="Ztransferor_flg" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Ztransferor_flg"
+					sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/><Property Name="Ztransferee_flg" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Ztransferee_flg"
+					sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/><Property Name="Ztransferor_n" Type="Edm.String" Nullable="false" MaxLength="35" sap:unicode="false" sap:label="Ztransferor_n"
+					sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/><Property Name="Ztransferee_n" Type="Edm.String" Nullable="false" MaxLength="35" sap:unicode="false" sap:label="Ztransferee_n"
+					sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/><Property Name="Zplate" Type="Edm.String" Nullable="false" MaxLength="18" sap:unicode="false" sap:label="Zplate" sap:creatable="false"
+					sap:updatable="false" sap:sortable="false" sap:filterable="false"/></EntityType>
+			<EntityContainer Name="ZGBC_FLEET_RETURN_SRV_Entities" m:IsDefaultEntityContainer="true" sap:supported-formats="atom json xlsx"><EntitySet Name="empDetailsSet" EntityType="ZGBC_FLEET_RETURN_SRV.empDetails" sap:creatable="false" sap:updatable="false"
+				sap:deletable="false" sap:pageable="false" sap:addressable="false" sap:content-version="1"/><EntitySet Name="transferCreateSet" EntityType="ZGBC_FLEET_RETURN_SRV.transferCreate" sap:creatable="false" sap:updatable="false"
+				sap:deletable="false" sap:pageable="false" sap:content-version="1"/><EntitySet Name="transferRequestDownloadSet" EntityType="ZGBC_FLEET_RETURN_SRV.transferRequestDownload" sap:creatable="false"
+				sap:updatable="false" sap:deletable="false" sap:pageable="false" sap:content-version="1"/></EntityContainer><atom:link xmlns:atom="http://www.w3.org/2005/Atom" rel="self" href="./sap/ZGBC_FLEET_RETURN_SRV/$metadata"/><atom:link xmlns:atom="http://www.w3.org/2005/Atom" rel="latest-version" href="./sap/ZGBC_FLEET_RETURN_SRV/$metadata"/></Schema>
+	</edmx:DataServices>
+</edmx:Edmx>
