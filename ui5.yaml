@@ -1,0 +1,42 @@
+specVersion: "3.1"
+metadata:
+  name: transfer.approval.zgbcfleet
+type: application
+server:
+  customMiddleware:
+    - name: fiori-tools-proxy
+      afterMiddleware: compression
+      configuration:
+        ignoreCertError: false
+        backend:
+          - path: /sap
+            url: https://dev.berain.com.sa:44310/
+            client: "100"
+            destination: DEV_BRN_HEC
+        ui5:
+          path:
+            - /resources
+            - /test-resources
+          url: https://ui5.sap.com
+          version: 1.52.45
+    - name: fiori-tools-appreload
+      afterMiddleware: compression
+      configuration:
+        port: 35729
+        path: webapp
+        delay: 300
+    - name: fiori-tools-preview
+      afterMiddleware: fiori-tools-appreload
+      configuration:
+        flp:
+          theme: sap_fiori_3
+          path: test/flpSandbox.html
+          intent:
+            object: app
+            action: tile
+        test:
+          - framework: QUnit
+            path: test/unit/unitTests.qunit.html
+          - framework: Testsuite
+          - framework: OPA5
+            path: test/integration/opaTests.qunit.html
